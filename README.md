@@ -1,4 +1,7 @@
-Hi, I'm a physicist (M.Sc.) working at the interface of **medical physics, machine learning and scientific software**, currently in the Radiotherapy Optimization group at DKFZ Heidelberg.
-- 🔬 Machine learning for radiotherapy outcome modelling — CNNs used directly as objective functions in treatment plan optimization
-- 🧰 Core developer of [**pyRadPlan**](https://github.com/e0404/pyRadPlan) — an open-source, AI-ready radiotherapy treatment planning toolkit in Python, interoperable with [matRad](https://github.com/e0404/matRad)
-- ⚙️ Mostly Python: deep learning, GPU backends, optimization, and building tools for research
+Hi, I'm a physicist and doctoral researcher developing tools and models to improve treatment selection for prostate cancer patients, with a focus on explainability and uncertainty quantification.
+
+I'm currently part of the "Multiparametric Methods for Early Detection of Prostate Cancer" group at the German Cancer Research Center (DKFZ).
+
+My prior work includes:
+- 🔬 Machine learning for radiotherapy outcome modelling, including the use of CNNs as objective functions in treatment plan optimization
+- 🧰 Core developer of [**pyRadPlan**](https://github.com/e0404/pyRadPlan)
