@@ -1,4 +1,4 @@
-Hi, I'm a physicist and doctoral researcher developing tools and models to improve treatment selection for prostate cancer patients, with a focus on explainability and uncertainty quantification.
+Hi, I'm a physicist and doctoral researcher developing agents, tools and models to improve treatment selection for prostate cancer patients, with a focus on explainability and uncertainty quantification.
 
 I'm currently part of the "Multiparametric Methods for Early Detection of Prostate Cancer" group at the German Cancer Research Center (DKFZ).
 
